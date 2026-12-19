@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: hicybercon-ctf-2026
+competition_id: hicybercon-ctf
+year: 2026
+name: HICyberCon 2026
+status: completed
+verification: verified
+dates:
+  start: '2026-10-30'
+  end: '2026-11-01'
+statistics:
+  participant_count: 163
+  challenge_count: null
+references:
+- title: CTFtime event 3460
+  url: https://ctftime.org/event/3460/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HICyberCon/2026
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

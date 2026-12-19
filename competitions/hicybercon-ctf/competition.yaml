@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: hicybercon-ctf
+name: HICyberCon
+country: BD
+organizer:
+  name: HiddenInvestigations
+  website: null
+website: https://ctf.hiddeninvestigations.net/
+description: HICyberCon is a capture-the-flag competition organised by HiddenInvestigations. The archive contains 1 edition(s), from 2026 to 2026.
+metadata:
+  established_year: 2026
+  recurring: false
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1704/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3460
+  url: https://ctftime.org/event/3460/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HICyberCon
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
