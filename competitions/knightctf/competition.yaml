@@ -1,0 +1,42 @@
+schema_version: '1.0'
+id: knightctf
+name: KnightCTF
+country: BD
+organizer:
+  name: Knight Squad
+  website: null
+website: https://2026.knightctf.com/
+description: KnightCTF is a capture-the-flag competition organised by Knight Squad. The archive contains 4 edition(s), from 2022 to 2026.
+metadata:
+  established_year: 2022
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/721/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1545
+  url: https://ctftime.org/event/1545/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2209
+  url: https://ctftime.org/event/2209/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2610
+  url: https://ctftime.org/event/2610/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3053
+  url: https://ctftime.org/event/3053/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/KnightCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
