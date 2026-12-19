@@ -1,0 +1,42 @@
+schema_version: '1.0'
+id: bdsec-ctf
+name: BDSec
+country: BD
+organizer:
+  name: Knight Squad
+  website: null
+website: https://2026.bdsec-ctf.com/
+description: BDSec is a capture-the-flag competition organised by Knight Squad. The archive contains 4 edition(s), from 2022 to 2026.
+metadata:
+  established_year: 2022
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/811/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1699
+  url: https://ctftime.org/event/1699/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1946
+  url: https://ctftime.org/event/1946/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2784
+  url: https://ctftime.org/event/2784/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3349
+  url: https://ctftime.org/event/3349/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BDSec
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

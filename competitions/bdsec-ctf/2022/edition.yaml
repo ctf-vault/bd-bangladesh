@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: bdsec-ctf-2022
+competition_id: bdsec-ctf
+year: 2022
+name: BDSec 2022
+status: completed
+verification: verified
+dates:
+  start: '2022-07-20'
+  end: '2022-07-21'
+statistics:
+  participant_count: 120
+  challenge_count: null
+references:
+- title: CTFtime event 1699
+  url: https://ctftime.org/event/1699/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BDSec/2022
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
