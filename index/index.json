@@ -5,113 +5,113 @@
         {
           "divisions": [],
           "name": "BDSec 2022",
-          "path": "competitions/bdsec/2022",
+          "path": "competitions/bdsec-ctf/2022",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "bdsec-2022-main-crypto-001",
+                  "id": "bdsec-ctf-2022-main-crypto-001",
                   "name": "CryptoCode",
-                  "path": "competitions/bdsec/2022/rounds/main/crypto/001-cryptocode",
+                  "path": "competitions/bdsec-ctf/2022/rounds/main/crypto/001-cryptocode",
                   "slug": "001-cryptocode"
                 },
                 {
                   "category": "crypto",
-                  "id": "bdsec-2022-main-crypto-002",
+                  "id": "bdsec-ctf-2022-main-crypto-002",
                   "name": "Dominoes",
-                  "path": "competitions/bdsec/2022/rounds/main/crypto/002-dominoes",
+                  "path": "competitions/bdsec-ctf/2022/rounds/main/crypto/002-dominoes",
                   "slug": "002-dominoes"
                 },
                 {
                   "category": "crypto",
-                  "id": "bdsec-2022-main-crypto-003",
+                  "id": "bdsec-ctf-2022-main-crypto-003",
                   "name": "Fake",
-                  "path": "competitions/bdsec/2022/rounds/main/crypto/003-fake",
+                  "path": "competitions/bdsec-ctf/2022/rounds/main/crypto/003-fake",
                   "slug": "003-fake"
                 },
                 {
                   "category": "crypto",
-                  "id": "bdsec-2022-main-crypto-004",
+                  "id": "bdsec-ctf-2022-main-crypto-004",
                   "name": "LoopLover",
-                  "path": "competitions/bdsec/2022/rounds/main/crypto/004-looplover",
+                  "path": "competitions/bdsec-ctf/2022/rounds/main/crypto/004-looplover",
                   "slug": "004-looplover"
                 },
                 {
                   "category": "pwn",
-                  "id": "bdsec-2022-main-pwn-001",
+                  "id": "bdsec-ctf-2022-main-pwn-001",
                   "name": "PwnRace",
-                  "path": "competitions/bdsec/2022/rounds/main/pwn/001-pwnrace",
+                  "path": "competitions/bdsec-ctf/2022/rounds/main/pwn/001-pwnrace",
                   "slug": "001-pwnrace"
                 },
                 {
                   "category": "rev",
-                  "id": "bdsec-2022-main-rev-001",
+                  "id": "bdsec-ctf-2022-main-rev-001",
                   "name": "BDSec_License_Checker_0x1",
-                  "path": "competitions/bdsec/2022/rounds/main/rev/001-bdsec-license-checker-0x1",
+                  "path": "competitions/bdsec-ctf/2022/rounds/main/rev/001-bdsec-license-checker-0x1",
                   "slug": "001-bdsec-license-checker-0x1"
                 },
                 {
                   "category": "rev",
-                  "id": "bdsec-2022-main-rev-002",
+                  "id": "bdsec-ctf-2022-main-rev-002",
                   "name": "BDSec_License_Checker_0x2",
-                  "path": "competitions/bdsec/2022/rounds/main/rev/002-bdsec-license-checker-0x2",
+                  "path": "competitions/bdsec-ctf/2022/rounds/main/rev/002-bdsec-license-checker-0x2",
                   "slug": "002-bdsec-license-checker-0x2"
                 },
                 {
                   "category": "rev",
-                  "id": "bdsec-2022-main-rev-003",
+                  "id": "bdsec-ctf-2022-main-rev-003",
                   "name": "BDSec_License_Checker_0x3",
-                  "path": "competitions/bdsec/2022/rounds/main/rev/003-bdsec-license-checker-0x3",
+                  "path": "competitions/bdsec-ctf/2022/rounds/main/rev/003-bdsec-license-checker-0x3",
                   "slug": "003-bdsec-license-checker-0x3"
                 },
                 {
                   "category": "rev",
-                  "id": "bdsec-2022-main-rev-004",
+                  "id": "bdsec-ctf-2022-main-rev-004",
                   "name": "FlagBox",
-                  "path": "competitions/bdsec/2022/rounds/main/rev/004-flagbox",
+                  "path": "competitions/bdsec-ctf/2022/rounds/main/rev/004-flagbox",
                   "slug": "004-flagbox"
                 },
                 {
                   "category": "rev",
-                  "id": "bdsec-2022-main-rev-005",
+                  "id": "bdsec-ctf-2022-main-rev-005",
                   "name": "SimpleMath",
-                  "path": "competitions/bdsec/2022/rounds/main/rev/005-simplemath",
+                  "path": "competitions/bdsec-ctf/2022/rounds/main/rev/005-simplemath",
                   "slug": "005-simplemath"
                 },
                 {
                   "category": "rev",
-                  "id": "bdsec-2022-main-rev-006",
+                  "id": "bdsec-ctf-2022-main-rev-006",
                   "name": "poster",
-                  "path": "competitions/bdsec/2022/rounds/main/rev/006-poster",
+                  "path": "competitions/bdsec-ctf/2022/rounds/main/rev/006-poster",
                   "slug": "006-poster"
                 },
                 {
                   "category": "rev",
-                  "id": "bdsec-2022-main-rev-007",
+                  "id": "bdsec-ctf-2022-main-rev-007",
                   "name": "shashdot",
-                  "path": "competitions/bdsec/2022/rounds/main/rev/007-shashdot",
+                  "path": "competitions/bdsec-ctf/2022/rounds/main/rev/007-shashdot",
                   "slug": "007-shashdot"
                 },
                 {
                   "category": "web",
-                  "id": "bdsec-2022-main-web-001",
+                  "id": "bdsec-ctf-2022-main-web-001",
                   "name": "Jungle_Templating",
-                  "path": "competitions/bdsec/2022/rounds/main/web/001-jungle-templating",
+                  "path": "competitions/bdsec-ctf/2022/rounds/main/web/001-jungle-templating",
                   "slug": "001-jungle-templating"
                 },
                 {
                   "category": "web",
-                  "id": "bdsec-2022-main-web-002",
+                  "id": "bdsec-ctf-2022-main-web-002",
                   "name": "KnightSquadShop",
-                  "path": "competitions/bdsec/2022/rounds/main/web/002-knightsquadshop",
+                  "path": "competitions/bdsec-ctf/2022/rounds/main/web/002-knightsquadshop",
                   "slug": "002-knightsquadshop"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/bdsec/2022/rounds/main"
+              "path": "competitions/bdsec-ctf/2022/rounds/main"
             }
           ],
           "year": 2022
@@ -119,71 +119,71 @@
         {
           "divisions": [],
           "name": "BDSec 2023",
-          "path": "competitions/bdsec/2023",
+          "path": "competitions/bdsec-ctf/2023",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "bdsec-2023-main-crypto-001",
+                  "id": "bdsec-ctf-2023-main-crypto-001",
                   "name": "E4sy_Crypto",
-                  "path": "competitions/bdsec/2023/rounds/main/crypto/001-e4sy-crypto",
+                  "path": "competitions/bdsec-ctf/2023/rounds/main/crypto/001-e4sy-crypto",
                   "slug": "001-e4sy-crypto"
                 },
                 {
                   "category": "misc",
-                  "id": "bdsec-2023-main-misc-001",
+                  "id": "bdsec-ctf-2023-main-misc-001",
                   "name": "IP_Addr",
-                  "path": "competitions/bdsec/2023/rounds/main/misc/001-ip-addr",
+                  "path": "competitions/bdsec-ctf/2023/rounds/main/misc/001-ip-addr",
                   "slug": "001-ip-addr"
                 },
                 {
                   "category": "pwn",
-                  "id": "bdsec-2023-main-pwn-001",
+                  "id": "bdsec-ctf-2023-main-pwn-001",
                   "name": "Ghost",
-                  "path": "competitions/bdsec/2023/rounds/main/pwn/001-ghost",
+                  "path": "competitions/bdsec-ctf/2023/rounds/main/pwn/001-ghost",
                   "slug": "001-ghost"
                 },
                 {
                   "category": "pwn",
-                  "id": "bdsec-2023-main-pwn-002",
+                  "id": "bdsec-ctf-2023-main-pwn-002",
                   "name": "anyaForger",
-                  "path": "competitions/bdsec/2023/rounds/main/pwn/002-anyaforger",
+                  "path": "competitions/bdsec-ctf/2023/rounds/main/pwn/002-anyaforger",
                   "slug": "002-anyaforger"
                 },
                 {
                   "category": "pwn",
-                  "id": "bdsec-2023-main-pwn-003",
+                  "id": "bdsec-ctf-2023-main-pwn-003",
                   "name": "callme",
-                  "path": "competitions/bdsec/2023/rounds/main/pwn/003-callme",
+                  "path": "competitions/bdsec-ctf/2023/rounds/main/pwn/003-callme",
                   "slug": "003-callme"
                 },
                 {
                   "category": "rev",
-                  "id": "bdsec-2023-main-rev-001",
+                  "id": "bdsec-ctf-2023-main-rev-001",
                   "name": "Lucky_Number",
-                  "path": "competitions/bdsec/2023/rounds/main/rev/001-lucky-number",
+                  "path": "competitions/bdsec-ctf/2023/rounds/main/rev/001-lucky-number",
                   "slug": "001-lucky-number"
                 },
                 {
                   "category": "rev",
-                  "id": "bdsec-2023-main-rev-002",
+                  "id": "bdsec-ctf-2023-main-rev-002",
                   "name": "Not_That_Easy",
-                  "path": "competitions/bdsec/2023/rounds/main/rev/002-not-that-easy",
+                  "path": "competitions/bdsec-ctf/2023/rounds/main/rev/002-not-that-easy",
                   "slug": "002-not-that-easy"
                 },
                 {
                   "category": "web",
-                  "id": "bdsec-2023-main-web-001",
+                  "id": "bdsec-ctf-2023-main-web-001",
                   "name": "Injection",
-                  "path": "competitions/bdsec/2023/rounds/main/web/001-injection",
+                  "path": "competitions/bdsec-ctf/2023/rounds/main/web/001-injection",
                   "slug": "001-injection"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/bdsec/2023/rounds/main"
+              "path": "competitions/bdsec-ctf/2023/rounds/main"
             }
           ],
           "year": 2023
@@ -191,155 +191,155 @@
         {
           "divisions": [],
           "name": "BDSec 2025",
-          "path": "competitions/bdsec/2025",
+          "path": "competitions/bdsec-ctf/2025",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "bdsec-2025-main-crypto-001",
+                  "id": "bdsec-ctf-2025-main-crypto-001",
                   "name": "Quantum_Mirage",
-                  "path": "competitions/bdsec/2025/rounds/main/crypto/001-quantum-mirage",
+                  "path": "competitions/bdsec-ctf/2025/rounds/main/crypto/001-quantum-mirage",
                   "slug": "001-quantum-mirage"
                 },
                 {
                   "category": "crypto",
-                  "id": "bdsec-2025-main-crypto-002",
+                  "id": "bdsec-ctf-2025-main-crypto-002",
                   "name": "Time_Based_Caesar",
-                  "path": "competitions/bdsec/2025/rounds/main/crypto/002-time-based-caesar",
+                  "path": "competitions/bdsec-ctf/2025/rounds/main/crypto/002-time-based-caesar",
                   "slug": "002-time-based-caesar"
                 },
                 {
                   "category": "forensics",
-                  "id": "bdsec-2025-main-forensics-001",
+                  "id": "bdsec-ctf-2025-main-forensics-001",
                   "name": "Chant_of_the_Drones",
-                  "path": "competitions/bdsec/2025/rounds/main/forensics/001-chant-of-the-drones",
+                  "path": "competitions/bdsec-ctf/2025/rounds/main/forensics/001-chant-of-the-drones",
                   "slug": "001-chant-of-the-drones"
                 },
                 {
                   "category": "forensics",
-                  "id": "bdsec-2025-main-forensics-002",
+                  "id": "bdsec-ctf-2025-main-forensics-002",
                   "name": "KShackZone_s_Phishing_Breach_Investigation",
-                  "path": "competitions/bdsec/2025/rounds/main/forensics/002-kshackzone-s-phishing-breach-investigation",
+                  "path": "competitions/bdsec-ctf/2025/rounds/main/forensics/002-kshackzone-s-phishing-breach-investigation",
                   "slug": "002-kshackzone-s-phishing-breach-investigation"
                 },
                 {
                   "category": "forensics",
-                  "id": "bdsec-2025-main-forensics-003",
+                  "id": "bdsec-ctf-2025-main-forensics-003",
                   "name": "Poisoned_Ledger_hex",
-                  "path": "competitions/bdsec/2025/rounds/main/forensics/003-poisoned-ledger-hex",
+                  "path": "competitions/bdsec-ctf/2025/rounds/main/forensics/003-poisoned-ledger-hex",
                   "slug": "003-poisoned-ledger-hex"
                 },
                 {
                   "category": "misc",
-                  "id": "bdsec-2025-main-misc-001",
+                  "id": "bdsec-ctf-2025-main-misc-001",
                   "name": "RiddleMe",
-                  "path": "competitions/bdsec/2025/rounds/main/misc/001-riddleme",
+                  "path": "competitions/bdsec-ctf/2025/rounds/main/misc/001-riddleme",
                   "slug": "001-riddleme"
                 },
                 {
                   "category": "misc",
-                  "id": "bdsec-2025-main-misc-002",
+                  "id": "bdsec-ctf-2025-main-misc-002",
                   "name": "Riddle_of_The_Child_and_the_Thirteenth",
-                  "path": "competitions/bdsec/2025/rounds/main/misc/002-riddle-of-the-child-and-the-thirteenth",
+                  "path": "competitions/bdsec-ctf/2025/rounds/main/misc/002-riddle-of-the-child-and-the-thirteenth",
                   "slug": "002-riddle-of-the-child-and-the-thirteenth"
                 },
                 {
                   "category": "misc",
-                  "id": "bdsec-2025-main-misc-003",
+                  "id": "bdsec-ctf-2025-main-misc-003",
                   "name": "The_Promise_Was_Not_True",
-                  "path": "competitions/bdsec/2025/rounds/main/misc/003-the-promise-was-not-true",
+                  "path": "competitions/bdsec-ctf/2025/rounds/main/misc/003-the-promise-was-not-true",
                   "slug": "003-the-promise-was-not-true"
                 },
                 {
                   "category": "network",
-                  "id": "bdsec-2025-main-network-001",
+                  "id": "bdsec-ctf-2025-main-network-001",
                   "name": "Hosts",
-                  "path": "competitions/bdsec/2025/rounds/main/network/001-hosts",
+                  "path": "competitions/bdsec-ctf/2025/rounds/main/network/001-hosts",
                   "slug": "001-hosts"
                 },
                 {
                   "category": "network",
-                  "id": "bdsec-2025-main-network-002",
+                  "id": "bdsec-ctf-2025-main-network-002",
                   "name": "Ports",
-                  "path": "competitions/bdsec/2025/rounds/main/network/002-ports",
+                  "path": "competitions/bdsec-ctf/2025/rounds/main/network/002-ports",
                   "slug": "002-ports"
                 },
                 {
                   "category": "network",
-                  "id": "bdsec-2025-main-network-003",
+                  "id": "bdsec-ctf-2025-main-network-003",
                   "name": "Router",
-                  "path": "competitions/bdsec/2025/rounds/main/network/003-router",
+                  "path": "competitions/bdsec-ctf/2025/rounds/main/network/003-router",
                   "slug": "003-router"
                 },
                 {
                   "category": "pwn",
-                  "id": "bdsec-2025-main-pwn-001",
+                  "id": "bdsec-ctf-2025-main-pwn-001",
                   "name": "Buzz_s_Memory_Mission",
-                  "path": "competitions/bdsec/2025/rounds/main/pwn/001-buzz-s-memory-mission",
+                  "path": "competitions/bdsec-ctf/2025/rounds/main/pwn/001-buzz-s-memory-mission",
                   "slug": "001-buzz-s-memory-mission"
                 },
                 {
                   "category": "pwn",
-                  "id": "bdsec-2025-main-pwn-002",
+                  "id": "bdsec-ctf-2025-main-pwn-002",
                   "name": "Rex_s_Counter_Crisis",
-                  "path": "competitions/bdsec/2025/rounds/main/pwn/002-rex-s-counter-crisis",
+                  "path": "competitions/bdsec-ctf/2025/rounds/main/pwn/002-rex-s-counter-crisis",
                   "slug": "002-rex-s-counter-crisis"
                 },
                 {
                   "category": "pwn",
-                  "id": "bdsec-2025-main-pwn-003",
+                  "id": "bdsec-ctf-2025-main-pwn-003",
                   "name": "Woody_s_Hidden_Trigger",
-                  "path": "competitions/bdsec/2025/rounds/main/pwn/003-woody-s-hidden-trigger",
+                  "path": "competitions/bdsec-ctf/2025/rounds/main/pwn/003-woody-s-hidden-trigger",
                   "slug": "003-woody-s-hidden-trigger"
                 },
                 {
                   "category": "rev",
-                  "id": "bdsec-2025-main-rev-001",
+                  "id": "bdsec-ctf-2025-main-rev-001",
                   "name": "Hacker_App",
-                  "path": "competitions/bdsec/2025/rounds/main/rev/001-hacker-app",
+                  "path": "competitions/bdsec-ctf/2025/rounds/main/rev/001-hacker-app",
                   "slug": "001-hacker-app"
                 },
                 {
                   "category": "rev",
-                  "id": "bdsec-2025-main-rev-002",
+                  "id": "bdsec-ctf-2025-main-rev-002",
                   "name": "Minar_52_Enigma",
-                  "path": "competitions/bdsec/2025/rounds/main/rev/002-minar-52-enigma",
+                  "path": "competitions/bdsec-ctf/2025/rounds/main/rev/002-minar-52-enigma",
                   "slug": "002-minar-52-enigma"
                 },
                 {
                   "category": "rev",
-                  "id": "bdsec-2025-main-rev-003",
+                  "id": "bdsec-ctf-2025-main-rev-003",
                   "name": "TasmotaHack",
-                  "path": "competitions/bdsec/2025/rounds/main/rev/003-tasmotahack",
+                  "path": "competitions/bdsec-ctf/2025/rounds/main/rev/003-tasmotahack",
                   "slug": "003-tasmotahack"
                 },
                 {
                   "category": "rev",
-                  "id": "bdsec-2025-main-rev-004",
+                  "id": "bdsec-ctf-2025-main-rev-004",
                   "name": "The_Story_Teller",
-                  "path": "competitions/bdsec/2025/rounds/main/rev/004-the-story-teller",
+                  "path": "competitions/bdsec-ctf/2025/rounds/main/rev/004-the-story-teller",
                   "slug": "004-the-story-teller"
                 },
                 {
                   "category": "rev",
-                  "id": "bdsec-2025-main-rev-005",
+                  "id": "bdsec-ctf-2025-main-rev-005",
                   "name": "revME",
-                  "path": "competitions/bdsec/2025/rounds/main/rev/005-revme",
+                  "path": "competitions/bdsec-ctf/2025/rounds/main/rev/005-revme",
                   "slug": "005-revme"
                 },
                 {
                   "category": "web",
-                  "id": "bdsec-2025-main-web-001",
+                  "id": "bdsec-ctf-2025-main-web-001",
                   "name": "Yeti_Killer",
-                  "path": "competitions/bdsec/2025/rounds/main/web/001-yeti-killer",
+                  "path": "competitions/bdsec-ctf/2025/rounds/main/web/001-yeti-killer",
                   "slug": "001-yeti-killer"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/bdsec/2025/rounds/main"
+              "path": "competitions/bdsec-ctf/2025/rounds/main"
             }
           ],
           "year": 2025
@@ -347,508 +347,508 @@
         {
           "divisions": [],
           "name": "BDSec 2026",
-          "path": "competitions/bdsec/2026",
+          "path": "competitions/bdsec-ctf/2026",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "forensics",
-                  "id": "bdsec-2026-main-forensics-001",
+                  "id": "bdsec-ctf-2026-main-forensics-001",
                   "name": "Inside_Job",
-                  "path": "competitions/bdsec/2026/rounds/main/forensics/001-inside-job",
+                  "path": "competitions/bdsec-ctf/2026/rounds/main/forensics/001-inside-job",
                   "slug": "001-inside-job"
                 },
                 {
                   "category": "misc",
-                  "id": "bdsec-2026-main-misc-001",
+                  "id": "bdsec-ctf-2026-main-misc-001",
                   "name": "Cordination_password",
-                  "path": "competitions/bdsec/2026/rounds/main/misc/001-cordination-password",
+                  "path": "competitions/bdsec-ctf/2026/rounds/main/misc/001-cordination-password",
                   "slug": "001-cordination-password"
                 },
                 {
                   "category": "pwn",
-                  "id": "bdsec-2026-main-pwn-001",
+                  "id": "bdsec-ctf-2026-main-pwn-001",
                   "name": "Ekusher_Shobdo",
-                  "path": "competitions/bdsec/2026/rounds/main/pwn/001-ekusher-shobdo",
+                  "path": "competitions/bdsec-ctf/2026/rounds/main/pwn/001-ekusher-shobdo",
                   "slug": "001-ekusher-shobdo"
                 },
                 {
                   "category": "pwn",
-                  "id": "bdsec-2026-main-pwn-002",
+                  "id": "bdsec-ctf-2026-main-pwn-002",
                   "name": "Muktir_Shongket",
-                  "path": "competitions/bdsec/2026/rounds/main/pwn/002-muktir-shongket",
+                  "path": "competitions/bdsec-ctf/2026/rounds/main/pwn/002-muktir-shongket",
                   "slug": "002-muktir-shongket"
                 },
                 {
                   "category": "pwn",
-                  "id": "bdsec-2026-main-pwn-003",
+                  "id": "bdsec-ctf-2026-main-pwn-003",
                   "name": "Phantom_Device",
-                  "path": "competitions/bdsec/2026/rounds/main/pwn/003-phantom-device",
+                  "path": "competitions/bdsec-ctf/2026/rounds/main/pwn/003-phantom-device",
                   "slug": "003-phantom-device"
                 },
                 {
                   "category": "rev",
-                  "id": "bdsec-2026-main-rev-001",
+                  "id": "bdsec-ctf-2026-main-rev-001",
                   "name": "Borrowed_Memory",
-                  "path": "competitions/bdsec/2026/rounds/main/rev/001-borrowed-memory",
+                  "path": "competitions/bdsec-ctf/2026/rounds/main/rev/001-borrowed-memory",
                   "slug": "001-borrowed-memory"
                 },
                 {
                   "category": "rev",
-                  "id": "bdsec-2026-main-rev-002",
+                  "id": "bdsec-ctf-2026-main-rev-002",
                   "name": "Broken_Printer",
-                  "path": "competitions/bdsec/2026/rounds/main/rev/002-broken-printer",
+                  "path": "competitions/bdsec-ctf/2026/rounds/main/rev/002-broken-printer",
                   "slug": "002-broken-printer"
                 },
                 {
                   "category": "rev",
-                  "id": "bdsec-2026-main-rev-003",
+                  "id": "bdsec-ctf-2026-main-rev-003",
                   "name": "Cold_Start",
-                  "path": "competitions/bdsec/2026/rounds/main/rev/003-cold-start",
+                  "path": "competitions/bdsec-ctf/2026/rounds/main/rev/003-cold-start",
                   "slug": "003-cold-start"
                 },
                 {
                   "category": "rev",
-                  "id": "bdsec-2026-main-rev-004",
+                  "id": "bdsec-ctf-2026-main-rev-004",
                   "name": "Crack_Me_Vault",
-                  "path": "competitions/bdsec/2026/rounds/main/rev/004-crack-me-vault",
+                  "path": "competitions/bdsec-ctf/2026/rounds/main/rev/004-crack-me-vault",
                   "slug": "004-crack-me-vault"
                 },
                 {
                   "category": "rev",
-                  "id": "bdsec-2026-main-rev-005",
+                  "id": "bdsec-ctf-2026-main-rev-005",
                   "name": "Easy_RE_Challenge",
-                  "path": "competitions/bdsec/2026/rounds/main/rev/005-easy-re-challenge",
+                  "path": "competitions/bdsec-ctf/2026/rounds/main/rev/005-easy-re-challenge",
                   "slug": "005-easy-re-challenge"
                 },
                 {
                   "category": "rev",
-                  "id": "bdsec-2026-main-rev-006",
+                  "id": "bdsec-ctf-2026-main-rev-006",
                   "name": "Four_Registers",
-                  "path": "competitions/bdsec/2026/rounds/main/rev/006-four-registers",
+                  "path": "competitions/bdsec-ctf/2026/rounds/main/rev/006-four-registers",
                   "slug": "006-four-registers"
                 },
                 {
                   "category": "rev",
-                  "id": "bdsec-2026-main-rev-007",
+                  "id": "bdsec-ctf-2026-main-rev-007",
                   "name": "Night_Shift",
-                  "path": "competitions/bdsec/2026/rounds/main/rev/007-night-shift",
+                  "path": "competitions/bdsec-ctf/2026/rounds/main/rev/007-night-shift",
                   "slug": "007-night-shift"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/bdsec/2026/rounds/main"
+              "path": "competitions/bdsec-ctf/2026/rounds/main"
             }
           ],
           "year": 2026
         }
       ],
-      "id": "bdsec",
+      "id": "bdsec-ctf",
       "name": "BDSec",
-      "path": "competitions/bdsec"
+      "path": "competitions/bdsec-ctf"
     },
     {
       "editions": [
         {
           "divisions": [],
           "name": "HICyberCon 2026",
-          "path": "competitions/hicybercon/2026",
+          "path": "competitions/hicybercon-ctf/2026",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "blockchain",
-                  "id": "hicybercon-2026-main-blockchain-001",
+                  "id": "hicybercon-ctf-2026-main-blockchain-001",
                   "name": "Dormant_Signer",
-                  "path": "competitions/hicybercon/2026/rounds/main/blockchain/001-dormant-signer",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/blockchain/001-dormant-signer",
                   "slug": "001-dormant-signer"
                 },
                 {
                   "category": "blockchain",
-                  "id": "hicybercon-2026-main-blockchain-002",
+                  "id": "hicybercon-ctf-2026-main-blockchain-002",
                   "name": "Pruned_Ledger",
-                  "path": "competitions/hicybercon/2026/rounds/main/blockchain/002-pruned-ledger",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/blockchain/002-pruned-ledger",
                   "slug": "002-pruned-ledger"
                 },
                 {
                   "category": "blockchain",
-                  "id": "hicybercon-2026-main-blockchain-003",
+                  "id": "hicybercon-ctf-2026-main-blockchain-003",
                   "name": "Quiet_Upgrade",
-                  "path": "competitions/hicybercon/2026/rounds/main/blockchain/003-quiet-upgrade",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/blockchain/003-quiet-upgrade",
                   "slug": "003-quiet-upgrade"
                 },
                 {
                   "category": "blockchain",
-                  "id": "hicybercon-2026-main-blockchain-004",
+                  "id": "hicybercon-ctf-2026-main-blockchain-004",
                   "name": "Standing_Order",
-                  "path": "competitions/hicybercon/2026/rounds/main/blockchain/004-standing-order",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/blockchain/004-standing-order",
                   "slug": "004-standing-order"
                 },
                 {
                   "category": "crypto",
-                  "id": "hicybercon-2026-main-crypto-001",
+                  "id": "hicybercon-ctf-2026-main-crypto-001",
                   "name": "Cairn",
-                  "path": "competitions/hicybercon/2026/rounds/main/crypto/001-cairn",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/crypto/001-cairn",
                   "slug": "001-cairn"
                 },
                 {
                   "category": "crypto",
-                  "id": "hicybercon-2026-main-crypto-002",
+                  "id": "hicybercon-ctf-2026-main-crypto-002",
                   "name": "ChronoGrind",
-                  "path": "competitions/hicybercon/2026/rounds/main/crypto/002-chronogrind",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/crypto/002-chronogrind",
                   "slug": "002-chronogrind"
                 },
                 {
                   "category": "crypto",
-                  "id": "hicybercon-2026-main-crypto-003",
+                  "id": "hicybercon-ctf-2026-main-crypto-003",
                   "name": "Cipher_Cascade",
-                  "path": "competitions/hicybercon/2026/rounds/main/crypto/003-cipher-cascade",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/crypto/003-cipher-cascade",
                   "slug": "003-cipher-cascade"
                 },
                 {
                   "category": "crypto",
-                  "id": "hicybercon-2026-main-crypto-004",
+                  "id": "hicybercon-ctf-2026-main-crypto-004",
                   "name": "Just_Give_Me_The_Flag_Man",
-                  "path": "competitions/hicybercon/2026/rounds/main/crypto/004-just-give-me-the-flag-man",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/crypto/004-just-give-me-the-flag-man",
                   "slug": "004-just-give-me-the-flag-man"
                 },
                 {
                   "category": "crypto",
-                  "id": "hicybercon-2026-main-crypto-005",
+                  "id": "hicybercon-ctf-2026-main-crypto-005",
                   "name": "Log_Jam",
-                  "path": "competitions/hicybercon/2026/rounds/main/crypto/005-log-jam",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/crypto/005-log-jam",
                   "slug": "005-log-jam"
                 },
                 {
                   "category": "crypto",
-                  "id": "hicybercon-2026-main-crypto-006",
+                  "id": "hicybercon-ctf-2026-main-crypto-006",
                   "name": "Rocinate",
-                  "path": "competitions/hicybercon/2026/rounds/main/crypto/006-rocinate",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/crypto/006-rocinate",
                   "slug": "006-rocinate"
                 },
                 {
                   "category": "crypto",
-                  "id": "hicybercon-2026-main-crypto-007",
+                  "id": "hicybercon-ctf-2026-main-crypto-007",
                   "name": "Rocinate_Revenge",
-                  "path": "competitions/hicybercon/2026/rounds/main/crypto/007-rocinate-revenge",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/crypto/007-rocinate-revenge",
                   "slug": "007-rocinate-revenge"
                 },
                 {
                   "category": "crypto",
-                  "id": "hicybercon-2026-main-crypto-008",
+                  "id": "hicybercon-ctf-2026-main-crypto-008",
                   "name": "Tyco",
-                  "path": "competitions/hicybercon/2026/rounds/main/crypto/008-tyco",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/crypto/008-tyco",
                   "slug": "008-tyco"
                 },
                 {
                   "category": "forensics",
-                  "id": "hicybercon-2026-main-forensics-001",
+                  "id": "hicybercon-ctf-2026-main-forensics-001",
                   "name": "Broken_Signals",
-                  "path": "competitions/hicybercon/2026/rounds/main/forensics/001-broken-signals",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/forensics/001-broken-signals",
                   "slug": "001-broken-signals"
                 },
                 {
                   "category": "forensics",
-                  "id": "hicybercon-2026-main-forensics-002",
+                  "id": "hicybercon-ctf-2026-main-forensics-002",
                   "name": "Ghost_in_the_Wire",
-                  "path": "competitions/hicybercon/2026/rounds/main/forensics/002-ghost-in-the-wire",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/forensics/002-ghost-in-the-wire",
                   "slug": "002-ghost-in-the-wire"
                 },
                 {
                   "category": "forensics",
-                  "id": "hicybercon-2026-main-forensics-003",
+                  "id": "hicybercon-ctf-2026-main-forensics-003",
                   "name": "Memory_Liar",
-                  "path": "competitions/hicybercon/2026/rounds/main/forensics/003-memory-liar",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/forensics/003-memory-liar",
                   "slug": "003-memory-liar"
                 },
                 {
                   "category": "forensics",
-                  "id": "hicybercon-2026-main-forensics-004",
+                  "id": "hicybercon-ctf-2026-main-forensics-004",
                   "name": "RESURRECTION_Operation_Eclipse_Void",
-                  "path": "competitions/hicybercon/2026/rounds/main/forensics/004-resurrection-operation-eclipse-void",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/forensics/004-resurrection-operation-eclipse-void",
                   "slug": "004-resurrection-operation-eclipse-void"
                 },
                 {
                   "category": "hardware",
-                  "id": "hicybercon-2026-main-hardware-001",
+                  "id": "hicybercon-ctf-2026-main-hardware-001",
                   "name": "C3_Vault",
-                  "path": "competitions/hicybercon/2026/rounds/main/hardware/001-c3-vault",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/hardware/001-c3-vault",
                   "slug": "001-c3-vault"
                 },
                 {
                   "category": "hardware",
-                  "id": "hicybercon-2026-main-hardware-002",
+                  "id": "hicybercon-ctf-2026-main-hardware-002",
                   "name": "Cold_Chain",
-                  "path": "competitions/hicybercon/2026/rounds/main/hardware/002-cold-chain",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/hardware/002-cold-chain",
                   "slug": "002-cold-chain"
                 },
                 {
                   "category": "hardware",
-                  "id": "hicybercon-2026-main-hardware-003",
+                  "id": "hicybercon-ctf-2026-main-hardware-003",
                   "name": "GhostBus",
-                  "path": "competitions/hicybercon/2026/rounds/main/hardware/003-ghostbus",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/hardware/003-ghostbus",
                   "slug": "003-ghostbus"
                 },
                 {
                   "category": "hardware",
-                  "id": "hicybercon-2026-main-hardware-004",
+                  "id": "hicybercon-ctf-2026-main-hardware-004",
                   "name": "Ground_Station",
-                  "path": "competitions/hicybercon/2026/rounds/main/hardware/004-ground-station",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/hardware/004-ground-station",
                   "slug": "004-ground-station"
                 },
                 {
                   "category": "hardware",
-                  "id": "hicybercon-2026-main-hardware-005",
+                  "id": "hicybercon-ctf-2026-main-hardware-005",
                   "name": "Tasmota_Vault",
-                  "path": "competitions/hicybercon/2026/rounds/main/hardware/005-tasmota-vault",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/hardware/005-tasmota-vault",
                   "slug": "005-tasmota-vault"
                 },
                 {
                   "category": "misc",
-                  "id": "hicybercon-2026-main-misc-001",
+                  "id": "hicybercon-ctf-2026-main-misc-001",
                   "name": "Dead_Air",
-                  "path": "competitions/hicybercon/2026/rounds/main/misc/001-dead-air",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/misc/001-dead-air",
                   "slug": "001-dead-air"
                 },
                 {
                   "category": "misc",
-                  "id": "hicybercon-2026-main-misc-002",
+                  "id": "hicybercon-ctf-2026-main-misc-002",
                   "name": "Forgotten_Secrets",
-                  "path": "competitions/hicybercon/2026/rounds/main/misc/002-forgotten-secrets",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/misc/002-forgotten-secrets",
                   "slug": "002-forgotten-secrets"
                 },
                 {
                   "category": "misc",
-                  "id": "hicybercon-2026-main-misc-003",
+                  "id": "hicybercon-ctf-2026-main-misc-003",
                   "name": "The_Collectors_Trail",
-                  "path": "competitions/hicybercon/2026/rounds/main/misc/003-the-collectors-trail",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/misc/003-the-collectors-trail",
                   "slug": "003-the-collectors-trail"
                 },
                 {
                   "category": "misc",
-                  "id": "hicybercon-2026-main-misc-004",
+                  "id": "hicybercon-ctf-2026-main-misc-004",
                   "name": "The_Foxglove_Trace",
-                  "path": "competitions/hicybercon/2026/rounds/main/misc/004-the-foxglove-trace",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/misc/004-the-foxglove-trace",
                   "slug": "004-the-foxglove-trace"
                 },
                 {
                   "category": "misc",
-                  "id": "hicybercon-2026-main-misc-005",
+                  "id": "hicybercon-ctf-2026-main-misc-005",
                   "name": "Warden_s_Maze",
-                  "path": "competitions/hicybercon/2026/rounds/main/misc/005-warden-s-maze",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/misc/005-warden-s-maze",
                   "slug": "005-warden-s-maze"
                 },
                 {
                   "category": "mobile",
-                  "id": "hicybercon-2026-main-mobile-001",
+                  "id": "hicybercon-ctf-2026-main-mobile-001",
                   "name": "Cipher",
-                  "path": "competitions/hicybercon/2026/rounds/main/mobile/001-cipher",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/mobile/001-cipher",
                   "slug": "001-cipher"
                 },
                 {
                   "category": "mobile",
-                  "id": "hicybercon-2026-main-mobile-002",
+                  "id": "hicybercon-ctf-2026-main-mobile-002",
                   "name": "VaultKeeper",
-                  "path": "competitions/hicybercon/2026/rounds/main/mobile/002-vaultkeeper",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/mobile/002-vaultkeeper",
                   "slug": "002-vaultkeeper"
                 },
                 {
                   "category": "network",
-                  "id": "hicybercon-2026-main-network-001",
+                  "id": "hicybercon-ctf-2026-main-network-001",
                   "name": "Operation_Chimera",
-                  "path": "competitions/hicybercon/2026/rounds/main/network/001-operation-chimera",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/network/001-operation-chimera",
                   "slug": "001-operation-chimera"
                 },
                 {
                   "category": "osint",
-                  "id": "hicybercon-2026-main-osint-001",
+                  "id": "hicybercon-ctf-2026-main-osint-001",
                   "name": "Low_Tide_Ledger",
-                  "path": "competitions/hicybercon/2026/rounds/main/osint/001-low-tide-ledger",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/osint/001-low-tide-ledger",
                   "slug": "001-low-tide-ledger"
                 },
                 {
                   "category": "osint",
-                  "id": "hicybercon-2026-main-osint-002",
+                  "id": "hicybercon-ctf-2026-main-osint-002",
                   "name": "Shadow_Identity",
-                  "path": "competitions/hicybercon/2026/rounds/main/osint/002-shadow-identity",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/osint/002-shadow-identity",
                   "slug": "002-shadow-identity"
                 },
                 {
                   "category": "osint",
-                  "id": "hicybercon-2026-main-osint-003",
+                  "id": "hicybercon-ctf-2026-main-osint-003",
                   "name": "The_Reason_for_the_Photograph",
-                  "path": "competitions/hicybercon/2026/rounds/main/osint/003-the-reason-for-the-photograph",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/osint/003-the-reason-for-the-photograph",
                   "slug": "003-the-reason-for-the-photograph"
                 },
                 {
                   "category": "osint",
-                  "id": "hicybercon-2026-main-osint-004",
+                  "id": "hicybercon-ctf-2026-main-osint-004",
                   "name": "chillin",
-                  "path": "competitions/hicybercon/2026/rounds/main/osint/004-chillin",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/osint/004-chillin",
                   "slug": "004-chillin"
                 },
                 {
                   "category": "pwn",
-                  "id": "hicybercon-2026-main-pwn-001",
+                  "id": "hicybercon-ctf-2026-main-pwn-001",
                   "name": "Apex_Engine",
-                  "path": "competitions/hicybercon/2026/rounds/main/pwn/001-apex-engine",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/pwn/001-apex-engine",
                   "slug": "001-apex-engine"
                 },
                 {
                   "category": "pwn",
-                  "id": "hicybercon-2026-main-pwn-002",
+                  "id": "hicybercon-ctf-2026-main-pwn-002",
                   "name": "LetMeOut",
-                  "path": "competitions/hicybercon/2026/rounds/main/pwn/002-letmeout",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/pwn/002-letmeout",
                   "slug": "002-letmeout"
                 },
                 {
                   "category": "pwn",
-                  "id": "hicybercon-2026-main-pwn-003",
+                  "id": "hicybercon-ctf-2026-main-pwn-003",
                   "name": "Project_Mangoo",
-                  "path": "competitions/hicybercon/2026/rounds/main/pwn/003-project-mangoo",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/pwn/003-project-mangoo",
                   "slug": "003-project-mangoo"
                 },
                 {
                   "category": "pwn",
-                  "id": "hicybercon-2026-main-pwn-004",
+                  "id": "hicybercon-ctf-2026-main-pwn-004",
                   "name": "Titan_Relay",
-                  "path": "competitions/hicybercon/2026/rounds/main/pwn/004-titan-relay",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/pwn/004-titan-relay",
                   "slug": "004-titan-relay"
                 },
                 {
                   "category": "rev",
-                  "id": "hicybercon-2026-main-rev-001",
+                  "id": "hicybercon-ctf-2026-main-rev-001",
                   "name": "Cold_Beacon",
-                  "path": "competitions/hicybercon/2026/rounds/main/rev/001-cold-beacon",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/rev/001-cold-beacon",
                   "slug": "001-cold-beacon"
                 },
                 {
                   "category": "rev",
-                  "id": "hicybercon-2026-main-rev-002",
+                  "id": "hicybercon-ctf-2026-main-rev-002",
                   "name": "Cold_Circuit",
-                  "path": "competitions/hicybercon/2026/rounds/main/rev/002-cold-circuit",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/rev/002-cold-circuit",
                   "slug": "002-cold-circuit"
                 },
                 {
                   "category": "rev",
-                  "id": "hicybercon-2026-main-rev-003",
+                  "id": "hicybercon-ctf-2026-main-rev-003",
                   "name": "Entitlement",
-                  "path": "competitions/hicybercon/2026/rounds/main/rev/003-entitlement",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/rev/003-entitlement",
                   "slug": "003-entitlement"
                 },
                 {
                   "category": "rev",
-                  "id": "hicybercon-2026-main-rev-004",
+                  "id": "hicybercon-ctf-2026-main-rev-004",
                   "name": "Epsilon_Drift",
-                  "path": "competitions/hicybercon/2026/rounds/main/rev/004-epsilon-drift",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/rev/004-epsilon-drift",
                   "slug": "004-epsilon-drift"
                 },
                 {
                   "category": "rev",
-                  "id": "hicybercon-2026-main-rev-005",
+                  "id": "hicybercon-ctf-2026-main-rev-005",
                   "name": "Last_Execution",
-                  "path": "competitions/hicybercon/2026/rounds/main/rev/005-last-execution",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/rev/005-last-execution",
                   "slug": "005-last-execution"
                 },
                 {
                   "category": "rev",
-                  "id": "hicybercon-2026-main-rev-006",
+                  "id": "hicybercon-ctf-2026-main-rev-006",
                   "name": "Night_Batch",
-                  "path": "competitions/hicybercon/2026/rounds/main/rev/006-night-batch",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/rev/006-night-batch",
                   "slug": "006-night-batch"
                 },
                 {
                   "category": "rev",
-                  "id": "hicybercon-2026-main-rev-007",
+                  "id": "hicybercon-ctf-2026-main-rev-007",
                   "name": "Obfuscated_Flow",
-                  "path": "competitions/hicybercon/2026/rounds/main/rev/007-obfuscated-flow",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/rev/007-obfuscated-flow",
                   "slug": "007-obfuscated-flow"
                 },
                 {
                   "category": "rev",
-                  "id": "hicybercon-2026-main-rev-008",
+                  "id": "hicybercon-ctf-2026-main-rev-008",
                   "name": "Signal_Lock",
-                  "path": "competitions/hicybercon/2026/rounds/main/rev/008-signal-lock",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/rev/008-signal-lock",
                   "slug": "008-signal-lock"
                 },
                 {
                   "category": "rev",
-                  "id": "hicybercon-2026-main-rev-009",
+                  "id": "hicybercon-ctf-2026-main-rev-009",
                   "name": "Snapfile",
-                  "path": "competitions/hicybercon/2026/rounds/main/rev/009-snapfile",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/rev/009-snapfile",
                   "slug": "009-snapfile"
                 },
                 {
                   "category": "rev",
-                  "id": "hicybercon-2026-main-rev-010",
+                  "id": "hicybercon-ctf-2026-main-rev-010",
                   "name": "The_Inner_Engine",
-                  "path": "competitions/hicybercon/2026/rounds/main/rev/010-the-inner-engine",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/rev/010-the-inner-engine",
                   "slug": "010-the-inner-engine"
                 },
                 {
                   "category": "stego",
-                  "id": "hicybercon-2026-main-stego-001",
+                  "id": "hicybercon-ctf-2026-main-stego-001",
                   "name": "Echoes_of_a_Forgotten_Canvas",
-                  "path": "competitions/hicybercon/2026/rounds/main/stego/001-echoes-of-a-forgotten-canvas",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/stego/001-echoes-of-a-forgotten-canvas",
                   "slug": "001-echoes-of-a-forgotten-canvas"
                 },
                 {
                   "category": "stego",
-                  "id": "hicybercon-2026-main-stego-002",
+                  "id": "hicybercon-ctf-2026-main-stego-002",
                   "name": "No_Bit_Sings_Alone",
-                  "path": "competitions/hicybercon/2026/rounds/main/stego/002-no-bit-sings-alone",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/stego/002-no-bit-sings-alone",
                   "slug": "002-no-bit-sings-alone"
                 },
                 {
                   "category": "stego",
-                  "id": "hicybercon-2026-main-stego-003",
+                  "id": "hicybercon-ctf-2026-main-stego-003",
                   "name": "Paper_Trail",
-                  "path": "competitions/hicybercon/2026/rounds/main/stego/003-paper-trail",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/stego/003-paper-trail",
                   "slug": "003-paper-trail"
                 },
                 {
                   "category": "stego",
-                  "id": "hicybercon-2026-main-stego-004",
+                  "id": "hicybercon-ctf-2026-main-stego-004",
                   "name": "Roof_of_Africa",
-                  "path": "competitions/hicybercon/2026/rounds/main/stego/004-roof-of-africa",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/stego/004-roof-of-africa",
                   "slug": "004-roof-of-africa"
                 },
                 {
                   "category": "stego",
-                  "id": "hicybercon-2026-main-stego-005",
+                  "id": "hicybercon-ctf-2026-main-stego-005",
                   "name": "Unremarable",
-                  "path": "competitions/hicybercon/2026/rounds/main/stego/005-unremarable",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/stego/005-unremarable",
                   "slug": "005-unremarable"
                 },
                 {
                   "category": "stego",
-                  "id": "hicybercon-2026-main-stego-006",
+                  "id": "hicybercon-ctf-2026-main-stego-006",
                   "name": "Whispers_in_the_Margin",
-                  "path": "competitions/hicybercon/2026/rounds/main/stego/006-whispers-in-the-margin",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/stego/006-whispers-in-the-margin",
                   "slug": "006-whispers-in-the-margin"
                 },
                 {
                   "category": "stego",
-                  "id": "hicybercon-2026-main-stego-007",
+                  "id": "hicybercon-ctf-2026-main-stego-007",
                   "name": "Zanzibar_Whisper",
-                  "path": "competitions/hicybercon/2026/rounds/main/stego/007-zanzibar-whisper",
+                  "path": "competitions/hicybercon-ctf/2026/rounds/main/stego/007-zanzibar-whisper",
                   "slug": "007-zanzibar-whisper"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/hicybercon/2026/rounds/main"
+              "path": "competitions/hicybercon-ctf/2026/rounds/main"
             }
           ],
           "year": 2026
         }
       ],
-      "id": "hicybercon",
+      "id": "hicybercon-ctf",
       "name": "HICyberCon",
-      "path": "competitions/hicybercon"
+      "path": "competitions/hicybercon-ctf"
     },
     {
       "editions": [
